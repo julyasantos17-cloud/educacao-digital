@@ -1,13 +1,13 @@
 body {
-    background-color:chocolate;
+    background-color:rgb(52, 40, 218);
     color:black;
     font-family:Arial, sans-serif;
     margin: 0;
 }
 
 header {
-    background-color: darkred;
-    color:darksalmon;
+    background-color: rgb(21, 22, 116);
+    color:rgb(51, 39, 160);
     text-align:black;
     padding: 30px;
 }
@@ -17,7 +17,7 @@ h1 {
 }
 
 h2{
-    color:brown
+    color:rgb(60, 149, 209)
 }
 
 p {
@@ -30,9 +30,9 @@ nav {
 }
 
 nav a {
-    color:chocolate;
+    color:rgb(15, 65, 156);
     text-decoration: none;
-    background-color: brown;
+    background-color: rgb(23, 62, 146);
     padding: 10px 15px;
     border-radius: 8px;
     margin: 5px;
@@ -40,7 +40,7 @@ nav a {
 }
 
 nav a:hover {
-    background-color: coral;
+    background-color: rgb(25, 37, 110);
 }
 
 main {
